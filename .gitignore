@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+credentials.json
+.silizap/
+*.pem
+*.key
+*.crt
+*.p12
+*.secret
+secrets/

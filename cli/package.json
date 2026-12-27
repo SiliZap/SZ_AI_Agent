@@ -1,0 +1,9 @@
+{
+  "name": "@silizap/cli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Silizap IoT onboarding CLI",
+  "bin": { "sz": "bin/sz.js" },
+  "engines": { "node": ">=18" },
+  "scripts": { "check": "node --check bin/sz.js" }
+}
