@@ -6,6 +6,8 @@ This repository contains the public onboarding CLI and AI Skill.
 
 Requires Node.js 18 or newer.
 
+
+
 ```powershell
 $env:SZ_API_URL="https://49.232.49.127/api/v2"
 node .\cli\bin\sz.js init --task <task-id>
